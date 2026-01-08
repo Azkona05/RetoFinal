@@ -4,16 +4,16 @@ package test;
 import static org.junit.Assert.assertEquals;
 
 import org.junit.Test;
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
+import org.junit.After;
+import org.junit.Before;
 
 import modelo.Equipo;
 
-class TestEquipo {
+public class TestEquipo {
 
 	Equipo equi;
-	@BeforeEach
-	void setUp() throws Exception {
+	@Before
+	public void setUp() throws Exception {
 		equi = new Equipo ();
 		equi.setCod_equi("PAT");
 		equi.setNombre_equipo("PATRIOTS");
@@ -45,11 +45,11 @@ class TestEquipo {
 	public void testToString() {
 		String equip;
 		equip = equi.toString();
-		assertEquals("Equipo [cod_equi=PAT, nombre_equipo=PATRIOTS]",equi.toString());
+		assertEquals("PATRIOTS",equi.toString());
 	}
 	
-	@AfterEach
-	void tearDown() throws Exception {
+	@After
+	public void tearDown() throws Exception {
 		equi=null;
 	}
 	

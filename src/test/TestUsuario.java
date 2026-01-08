@@ -1,18 +1,18 @@
 package test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.Assert.*;
 
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
+import org.junit.After;
+import org.junit.Before;
+import org.junit.Test;
 
 import modelo.Usuario;
 
-class TestUsuario {
+public class TestUsuario {
 
 	Usuario usu;
-	@BeforeEach
-	void setUp() throws Exception {
+	@Before
+	public void setUp() throws Exception {
 		usu= new Usuario();
 		usu.setNombre("noyakoubi@gmail.com");
 		usu.setPassword("Nora123");
@@ -48,8 +48,8 @@ class TestUsuario {
 	}
 	
 	
-	@AfterEach
-	void tearDown() throws Exception {
+	@After
+	public void tearDown() throws Exception {
 	}
 
 	

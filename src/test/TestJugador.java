@@ -4,17 +4,17 @@ package test;
 import static org.junit.Assert.assertEquals;
 
 import org.junit.Test;
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
+import org.junit.After;
+import org.junit.Before;
 
 import modelo.EnumPosicion;
 import modelo.Jugador;
 
-class TestJugador {
+public class TestJugador {
 
 	Jugador juga;
-	@BeforeEach
-	void setUp() throws Exception {
+	@Before
+	public void setUp() throws Exception {
 		juga = new Jugador();
 		juga.setDni("16093711J");
 		juga.setNombre("Nora");
@@ -94,11 +94,11 @@ class TestJugador {
 	public void testToString() {
 		String jugad;
 		jugad = juga.toString();
-		assertEquals("Jugador [dni=16093711J, nombre=Nora, apellido=Yakoubi, dorsal=0, posicion=QUARTERBACK]",juga.toString());
+		assertEquals("Jugador [dni=16093711J, nombre=Nora, apellido=Yakoubi, dorsal=0, posicion=QUARTERBACK, cod_Equi=PAT]",juga.toString());
 	}
 	
-	@AfterEach
-	void tearDown() throws Exception {
+	@After
+	public void tearDown() throws Exception {
 		juga=null;
 	}
 
