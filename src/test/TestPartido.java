@@ -6,15 +6,15 @@ import static org.junit.Assert.assertEquals;
 import java.time.LocalDate;
 
 import org.junit.Test;
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
+import org.junit.After;
+import org.junit.Before;
 import modelo.Partido;
 
-class TestPartido {
+public class TestPartido {
 
 	Partido part;
-	@BeforeEach
-	void setUp() throws Exception {
+	@Before
+	public void setUp() throws Exception {
 		part=new Partido();
 		part.setCod_part(0);
 		part.setEquipo_local("PAW");
@@ -91,15 +91,15 @@ class TestPartido {
 	}
 	
 	
-	@AfterEach
-	void tearDown() throws Exception {
+	@After
+	public void tearDown() throws Exception {
 	}
 
 	@Test
 	public void testToString() {
 		String parti;
 		parti = part.toString();
-		assertEquals("Partido [cod_part=0, equipo_local=PAW, equipo_visitante=JET, ganador=VISITANTE, fecha=2025-01-12]",part.toString());
+		assertEquals("Partido [cod_part=0, equipo_local=PAW, equipo_visitante=JET, ganador=PAW, fecha=2025-01-12, cod_comp= NAC]",part.toString());
 	}
 
 }
